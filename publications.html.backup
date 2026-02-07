@@ -1,0 +1,510 @@
+	<!DOCTYPE html>
+	<html lang="zxx" class="no-js">
+	<head>
+		<!-- Mobile Specific Meta -->
+		<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+		<!-- Favicon-->
+		<link rel="shortcut icon" href="img/fav.png">
+		<!-- Author Meta -->
+		<meta name="author" content="colorlib">
+		<!-- Meta Description -->
+		<meta name="description" content="">
+		<!-- Meta Keyword -->
+		<meta name="keywords" content="">
+		<!-- meta character set -->
+		<meta charset="UTF-8">
+		<!-- Site Title -->
+		<title>Dr. Kishor R. Kolhe</title>
+		
+		<!-- Vendor CSS Files -->
+  <link href="js/vendor/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  
+  <link href="js/vendor/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
+  <link href="js/vendor/vendor/venobox/venobox.css" rel="stylesheet">
+  <link href="js/vendor/vendor/owl.carousel/assets/owl.carousel.min.css" rel="stylesheet">
+  <link href="js/vendor/vendor/aos/aos.css" rel="stylesheet">
+  <link href="js/vendor/vendor/icofont/icofont.min.css" rel="stylesheet">
+
+		<link href="https://fonts.googleapis.com/css?family=Poppins:100,200,400,300,500,600,700" rel="stylesheet"> 
+			<!--
+			CSS
+			============================================= -->
+			<link rel="stylesheet" href="css/linearicons.css">
+			<!-- <link rel="stylesheet" href="css/font-awesome.min.css">-->
+		    <link rel="stylesheet" href="plugins/fontawesome-free-5.0.1/css/fontawesome-all.css">
+			<link rel="stylesheet" href="css/bootstrap.css">
+			<link rel="stylesheet" href="css/magnific-popup.css">
+			<link rel="stylesheet" href="css/nice-select.css">							
+			<link rel="stylesheet" href="css/animate.min.css">
+			<link rel="stylesheet" href="css/owl.carousel.css">			
+			<link rel="stylesheet" href="css/jquery-ui.css">
+			<link rel="stylesheet" href="css/main1.css">
+			<link rel="stylesheet" href="css/main.css">
+			<link rel="stylesheet" href="css/style.css">
+		    <link rel="stylesheet" href="css/responsive.css">
+
+		</head>
+		<body>	
+		<!--
+		  <header id="header" id="home">
+	  		<div class="header-top">
+	  			<div class="container">
+			  		<div class="row">
+			  			<div class="col-lg-6 col-sm-6 col-8 header-top-left no-padding">
+			  				<ul>
+								<li><a href="https://www.facebook.com/kishor.kolhe.50"><i class="fa fa-facebook"></i></a></li>
+								<li><a href="#"><i class="fa fa-twitter"></i></a></li>
+								<li><a href="#"><i class="fa fa-linkedin"></i></a></li>
+								<li><a href="#"><i class="fa fa-youtube"></i></a></li>
+								<!--<li><a href="#"><i class="fa fa-dribbble"></i></a></li>
+								<li><a href="#"><i class="fa fa-behance"></i></a></li> 
+			  				</ul>			
+			  			</div>
+			  			<div class="col-lg-6 col-sm-6 col-4 header-top-right no-padding">
+			  				<a href="91-9822888519"><span class="lnr lnr-phone-handset"></span> <span class="text">9822888519</span></a>
+			  				<a href="mailto:krkolhe@gmail.com"><span class="lnr lnr-envelope"></span> <span class="text">krkolhe@gmail.com</span></a>			
+			  			</div>
+			  		</div>			  					
+	  			</div>
+			</div>
+		    <div class="container main-menu">
+		    	<div class="row align-items-center justify-content-between d-flex">
+			      <div id="logo">
+			        <a href="index.html"><img src="img/logo.png" alt="" style="" /></a>
+			      </div>
+			      <nav id="nav-menu-container">
+			        <ul class="nav-menu">
+			          <li><a href="index.html">Home</a></li>
+			          <li><a href="index.html#education">ACADEMIC PROFILE</a></li>
+			          <li><a href="index.html#experience">HONORS & ACHIEVEMENTS</a></li>
+			          <li><a href="index.html#publications">PUBLICATIONS</a></li>	
+			          <li><a href="index.html">PROJECTS</a></li>					          					          		          
+			          <li><a href="index.html">TEACHING</a></li>					          					          		          
+			          <li><a href="index.html">STUDENTS</a></li>					          					          		          
+			          <li><a href="testimonials">TESTIMONIALS</a></li>					          					          		          
+			          <li><a href="gallery.html">GALLERY</a></li>
+					
+					  <li><a href="cv.html">CV</a></li>
+			        </ul>
+			      </nav>	    		
+		    	</div>
+		    </div>
+		  </header>
+						
+					</div>
+				</div>					
+			</section>-->
+
+			
+<header id="header" id="home">
+      <div class="header-top">
+                <div class="container">
+                  <div class="row">
+                    <div class="col-lg-6 col-sm-6 col-8 header-top-left no-padding">
+                      <ul>
+                      <li><a href="https://www.facebook.com/kishor.kolhe.50"><i class="fab fa-facebook-f"></i></a></li>
+                      <li><a href="https://twitter.com/kishorkolhe6"><i class="fab fa-twitter"></i></a></li>
+                      <li><a href="https://www.linkedin.com/in/kishor-kolhe-1696317"><i class="fab fa-linkedin-in"></i></a></li>
+                      <li><a href="https://www.youtube.com/channel/UCjAU8KWnxL44s5XqOxmIIfw"><i class="fab fa-youtube"></i></a></li>
+                      <li><a href="https://instagram.com/krkolhe?igshid=o74zc58po954"><i class="fab fa-instagram"></i></a></li>
+                      </ul>			
+                    </div>
+                    <div class="col-lg-6 col-sm-6 col-4 header-top-right no-padding">
+                      <a href="91-9822888519"><span class="lnr lnr-phone-handset"></span> <span class="text">9822888519</span></a>
+                      <a href="mailto:krkolhe@gmail.com"><span class="lnr lnr-envelope"></span> <span class="text">krkolhe@gmail.com</span></a>			
+                    </div>
+                  </div>			  					
+                </div>
+            </div>
+            </header> 
+
+	<header class="header d-flex flex-row">
+  
+		<div class="header_content d-flex flex-row align-items-center">
+			
+			<div class="logo_container">
+				<div class="logo">
+					<img src="img/logo.png" alt=""> 
+					
+				</div>
+
+				
+			</div>
+
+			<!-- Main Navigation -->
+			<nav class="main_nav_container">
+				<div class="main_nav">
+					<ul class="main_nav_list">
+						<li class="main_nav_item"><a href="index.html">HOME</a></li>
+						<li class="main_nav_item"><a href="academic_profile.html">ACADEMIC PROFILE</a></li>
+						<li class="main_nav_item"><a href="honors_achivements.html">HONORS & ACHIEVEMENTS</a></li>
+						<li class="main_nav_item"><a href="publications.html">PUBLICATIONS</a></li>
+						<li class="main_nav_item"><a href="project.html">PROJECTS</a></li>
+						<li class="main_nav_item"><a href="teaching.html">TEACHING</a></li>
+						<li class="main_nav_item"><a href="student.html">STUDENTS</a></li>
+						<li class="main_nav_item"><a href="testimonials-dynamic.html">TESTIMONIALS</a></li>
+						<li class="main_nav_item"><a href="gallery.html">GALLERY</a></li>
+						<li class="main_nav_item"><a href="cv.html">CV</a></li>
+					</ul>
+				</div>
+			</nav>
+		</div>
+		
+		
+		<div class="hamburger_container">
+			<i class="fas fa-bars trans_200"></i>
+		</div>
+	</header>
+	
+	<div class="menu_container menu_mm">
+
+	
+		<div class="menu_close_container">
+			<div class="menu_close"></div>
+		</div>
+
+		<div class="menu_inner menu_mm">
+			<div class="menu menu_mm">
+				<ul class="menu_list menu_mm">
+					<li class="menu_item menu_mm"><a href="index.html">HOME</a></li>
+					<li class="menu_item menu_mm"><a href="academic_profile.html">ACADEMIC PROFILE</a></li>
+					<li class="menu_item menu_mm"><a href="honors_achivements.html">HONORS & ACHIEVEMENTS</a></li>
+					<li class="menu_item menu_mm"><a href="publications.html">PUBLICATIONS</a></li>
+					<li class="menu_item menu_mm"><a href="project.html">PROJECTS</a></li>
+					<li class="menu_item menu_mm"><a href="teaching.html">TEACHING</a></li>
+					<li class="menu_item menu_mm"><a href="student.html">STUDENTS</a></li>
+				<li class="menu_item menu_mm"><a href="testimonials-dynamic.html">TESTIMONIALS</a></li>
+					<li class="menu_item menu_mm"><a href="gallery.html">GALLERY</a></li>
+					<li class="menu_item menu_mm"><a href="cv.html">CV</a></li>
+				</ul>
+
+			
+				
+				<div class="menu_social_container menu_mm">
+					<ul class="menu_social menu_mm">
+						<li class="menu_social_item menu_mm"><a href="https://www.facebook.com/kishor.kolhe.50"><i class="fab fa-facebook-f"></i></a></li>
+						<li class="menu_social_item menu_mm"><a href="https://twitter.com/kishorkolhe6"><i class="fab fa-twitter"></i></a></li>
+						<li class="menu_social_item menu_mm"><a href="https://www.linkedin.com/in/kishor-kolhe-1696317"><i class="fab fa-linkedin-in"></i></a></li>
+						<li class="menu_social_item menu_mm"><a href="https://www.youtube.com/channel/UCjAU8KWnxL44s5XqOxmIIfw"><i class="fab fa-youtube"></i></a></li>
+						<li class="menu_social_item menu_mm"><a href="https://instagram.com/krkolhe?igshid=o74zc58po954"><i class="fab fa-instagram"></i></a></li>
+
+					</ul>
+				</div>	
+			</div>
+		</div>
+	</div> 
+			<section class="banner-area relative about-banner" id="home">	
+				<div class="overlay overlay-bg">
+				<img src="img/mit-wpu.jpg" class="mit-logo">	</div>
+				<div class="container">				
+					<div class="row d-flex align-items-center justify-content-center">
+						<div class="about-content col-lg-12">											
+						</div>	
+					</div>
+				</div>
+			</section>
+			<!-- End banner Area -->	
+				
+
+        		
+			<!-- ======= Facts Section ======= -->
+    <section id="facts" class="facts">
+      <div class="container">
+
+        <div class="section-title">
+          <h1>Publications</h1>
+          <h4>Total Publications : 54</h4>
+        </div>
+
+        <div class="row no-gutters">
+
+          <div class="col-lg-3 col-md-6 d-md-flex align-items-md-stretch" data-aos="fade-up" data-aos-delay="100">
+            <div class="count-box">
+              <i class="icofont-paper"></i>
+              <span data-toggle="counter-up">27</span>
+              <p><strong>International Journal</strong></p>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6 d-md-flex align-items-md-stretch" data-aos="fade-up" data-aos-delay="200">
+            <div class="count-box">
+              <i class="icofont-paper"></i>
+              <span data-toggle="counter-up">01</span>
+              <p><strong>National Journal</strong></p>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6 d-md-flex align-items-md-stretch" data-aos="fade-up" data-aos-delay="300">
+            <div class="count-box">
+              <i class="icofont-presentation-alt"></i>
+              <span data-toggle="counter-up">12</span>
+              <p><strong>International Conference</strong></p>
+            </div>
+          </div>
+
+           <div class="col-lg-3 col-md-6 d-md-flex align-items-md-stretch" data-aos="fade-up" data-aos-delay="300">
+            <div class="count-box">
+              <i class="icofont-presentation-alt"></i>
+              <span data-toggle="counter-up">14</span>
+              <p><strong>National Conference</strong></p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section><!-- End Facts Section -->
+
+    <section id="publications" class="publications">
+    <div class="container">
+     <div class="publications_title">
+        <h3>International Journal</h3>
+     </div>
+
+     <div class="publications_para">
+     <ol>     <!-- PUBLICATIONS START - Populated by server -->    
+	 <li><p>Mr. K. R. Kolhe, Mr. P. R. Devale, Pallavi Shrivastava, “Dynamic Dictionary Based Lossless Multimedia Data Compression”, International Journal of Computer Applications in Engineering, Technology and Sciences (IJ-CA-ETS), ISSN: 0974-3596, Volume 3, Issue 1, pp. 17-27, October 2010.</p></li>
+
+	 <li><p>K. R. Kolhe, P. R. Devale, P. Shrivastava, <a href="https://www.ijcaonline.org/archives/volume10/number1/1444-1953">“High Performance Lossless Multimedia Data Compression through Improved Dictionary”</a>, International Journal of Computer Applications (IJCA), ISSN: 0975-8887, Volume 10, Issue 1, pp. 29-35, November 2010. <a href="https://www.ijcaonline.org/archives/volume10/number1/1444-1953">Link<i class="icofont-external-link"></i></a></p></li>
+	
+	 <li><p>Kishor R. Kolhe, Dr. Akhilesh R. Upadhyay, “A Lossless Minimum Redundancy Algorithm Using Dynamic Dictionary”, International Journal of Engineering Practices (IJEP), ISSN: 2277-9701, Volume 1, Issue 2, pp. 1-6, October, 2012.</p></li>
+	
+	 <li><p>Kishor R. Kolhe, Akhilesh R. Upadhyay, <a href="http://www.ijcaonline.org/proceedings/icett/number4/9851-1031">“Visualization of Graphical Modeling Framework as Recovery Process for Reverse Engineering in Object Oriented Design”</a>, International Journal of Computer Applications (IJCA), ISSN: 0975- 8887, Issue 4, pp. 6-11, December, 2012.<a href="http://www.ijcaonline.org/proceedings/icett/number4/9851-1031">Link<i class="icofont-external-link"></i></a></p></li>
+
+	 <li><p>Rajesh Shankar Dongare, Kishor R. Kolhe, et al., “Improved Intrusion Detection System for Cloud Environment”, International Journal of Advanced and Innovative Research (IJAIR), ISSN: 2278-7844, Volume 2, Issue 3, pp. 189-193, March, 2013.</p></li>
+
+	 <li><p>Swati Waghmode, Dr. Kishor R. Kolhe, "Hybrid Approach for Cost Estimation Method using Adoptive Value Reduction Technique in Software Engineering", Cyber Times International Journal of Technology & Management (CTIJTM), ISSN: 2278-7518, Volume 7, Issue 1, pp. 608-614, October 2013.</p></li>
+	
+	 <li><p>Sourabh Somvanshi, Dr. Kishor Kolhe, et al., <a href="http://ijarcsms.com/docs/paper/volume2/issue4/V2I4-0062.pdf">"Online Authoring Tool for Knowledge Management System"</a>, International Journal of Advance Research in Computer Science and Management Studies (IJARCSM), ISSN (Online): 2321-7782, Volume 2, Issue 4, pp. 205-208, April 2014. <a href="http://ijarcsms.com/docs/paper/volume2/issue4/V2I4-0062.pdf">Link<i class="icofont-external-link"></i></a></p></li>
+
+	 <li><p>Swati Waghmode, Dr. Kishor Kolhe, <a href="http://ijircce.com/upload/2014/april/17l_anovel.pdf">"A Novel Way of Cost Estimation in Software Project Development Based on Clustering Techniques"</a>, International Journal of Innovative Research in Computer and Communication Engineering (IJIRCCE), An ISO 3297: 2007 Certified Organization, ISSN (Online): 2320-9801, ISSN (Print): 2320-9798, Volume 2, Issue 4, pp. 3892-3899, April 2014. <a href="http://ijircce.com/upload/2014/april/17l_anovel.pdf">Link<i class="icofont-external-link"></i></a></p></li>
+	 
+	 <li><p>Kaushik N. Gotefode, Dr. Kishor R. Kolhe, <a href="https://www.ijaprr.com/download/1440219986.pdf">“A Survey on Energy Efficient Hierarchical Routing Protocol in Wireless Sensor Network”</a>, International Journal of Allied Practice, Research and Review (IJAPRR), ISSN: 2350-1294, Vol 1, Issue 4, pp. 14-23, December 2014. <a href="https://www.ijaprr.com/download/1440219986.pdf">Link<i class="icofont-external-link"></i></a></p></li>
+
+	 <li><p>Sapana Vasave, Prof. Dr. Kishor R. Kolhe, <a href="https://www.ijsr.net/get_abstract.php?paper_id=SUB15315">“Survey on: Query services in Cloud Security”</a>, International Journal of Science and Research (IJSR), ISSN (Online): 2319-7064, Volume 4, Issue 1, pp. 19-24, January 2015. <a href="https://www.ijsr.net/get_abstract.php?paper_id=SUB15315">Link<i class="icofont-external-link"></i></a></p></li>
+
+	 <li><p>Pranjali D. Dhore, Dr. Kishor R. Kolhe, <a href="https://www.ijaprr.com/download/1440395744.pdf">“A Survey for Dynamic Balancing of workload & Scalability in Cloud Environment”</a>, International Journal of Allied Practice, Research and Review (IJAPRR), ISSN: 2350-1294, Volume 2, Issue 1, pp. 19-24, January 2015. <a href="https://www.ijaprr.com/download/1440395744.pdf">Link<i class="icofont-external-link"></i></a></p></li>
+
+	 <li><p>Sapana Vasave, Dr. Kishor R. Kolhe, “Cloud Confidentiality and improved Efficient Query services using RASP”, International Journal of Advanced Information Science and Technology (IJAIST), ISSN: 2319-2682 Volume 40, Issue 40, pp. 1-5, August 2015.</p></li>
+
+	 <li><p>Megha Baraskar, Prof. Dr. K. R. Kolhe, <a href="http://www.ijircce.com/upload/2015/december/60_AUTHENTICATION.pdf">“Authentication and Access Control for Multi Keyword Ranked Search over Encrypted Data-AMRSED”</a>, International Journal of Innovative Research in Computer and Communication Engineering (IJIRCCE), ISSN(PRINT): 2320-9798, ISSN (Online): 2320–9801, Volume 3, Issue 12, December, 2015. <a href="http://www.ijircce.com/upload/2015/december/60_AUTHENTICATION.pdf">Link<i class="icofont-external-link"></i></a></p></li>
+
+	 <li><p>Rameshwar Gaikwad, Prof. Dr. Kishor R. Kolhe, <a href="https://www.ijsr.net/archive/v4i12/22121501.pdf">“Review Paper on Next Generation Collaborative Filtering of Data Based on Typicality Method”</a>, International Journal of Science and Research (IJSR), ISSN (Online): 2319-7064, Volume 4 Issue 12, pp. 1850-1852, December 2015. <a href="https://www.ijsr.net/archive/v4i12/22121501.pdf">Link<i class="icofont-external-link"></i></a></p></li>
+
+	 <li><p>Megha Baraskar, Dr. Kishor Kolhe, <a href="https://www.ijser.in/archives/v4i8/IJSER15907.pdf">"A Secure Multi-Keyword Ranked Search by Using Conditional Random Field and Blind Storage over Encrypted Mobile Cloud Data"</a>", International Journal of Scientific Engineering and Research (IJSER), ISSN (Online): 2347-3878, Volume 4 Issue 8, pp.15-19, August 2016. <a href="https://www.ijser.in/archives/v4i8/IJSER15907.pdf">Link<i class="icofont-external-link"></i></a></p></li>
+
+	 <li><p>Priyanka Raut, Dr. Prof. Kishor Kolhe, <a href="http://ijcsn.org/IJCSN-2017/6-3/Secure-Energy-Efficient-Data-Transmission-over-WSNs.pdf">“Secure Energy Efficient Data Transmission over WSNs”</a>, International Journal of Computer Science and Network (IJCSN), ISSN (Online): 2277-5420, Volume 06, Issue 03, pp. 433-437, June, 2017. <a href="http://ijcsn.org/IJCSN-2017/6-3/Secure-Energy-Efficient-Data-Transmission-over-WSNs.pdf">Link<i class="icofont-external-link"></i></a></p></li>
+
+	 <li><p>Priyanka Khandekar, Kishor Kolhe, <a href="http://www.ijsrd.com/articles/IJSRDV5I60455.pdf">“An Automated SAN Solutions Overcome by Threshold Cryptography for Security by using Cloud Computing”</a>, International Journal for Scientific Research & Development (IJSRD), ISSN (Online): 2321-0613, Volume 05, Issue 06, pp. 917-919, August, 2017. <a href="http://www.ijsrd.com/articles/IJSRDV5I60455.pdf">Link<i class="icofont-external-link"></i></a></p></li>
+
+	 <li><p>Amit Hajare, Dr. Kishor R. Kolhe, <a href="https://www.ijser.org/onlineResearchPaperViewer.aspx?Online-Bank-Transaction-Processing-System-An-Operational-Overview.pdf">“Online Bank Transaction Processing System: An Operational Overview”</a>", International Journal of Scientific & Engineering Research (IJSER), ISSN (Online): 2229-5518, Volume 8, Issue 11, pp. 1445-1451, November, 2017. <a href="https://www.ijser.org/onlineResearchPaperViewer.aspx?Online-Bank-Transaction-Processing-System-An-Operational-Overview.pdf">Link<i class="icofont-external-link"></i></a></p></li>
+
+	 <li><p>Md Zafruddin, Prof. Dr. Kishor R. Kolhe, et al., <a href="http://www.ijircce.com/upload/2018/march/13_TWO%20_IEEE.pdf">“Survey on Two Factor Data Security Protection Mechanism for Cloud Services”</a>, International Journal of Innovative Research in Computer and Communication Engineering (IJIRCCE), ISSN (Online): 2320-9801, DOI: 10.15680/IJIRCCE.2018.0603013, Volume 6, Issue 3, pp. 1856-1858, March, 2018. <a href="http://www.ijircce.com/upload/2018/march/13_TWO%20_IEEE.pdf">Link<i class="icofont-external-link"></i></a></p></li>
+
+	 <li><p>Md Zafruddin, Prof. Dr. Kishor R. Kolhe, et al., <a href="http://www.ijirset.com/upload/2018/april/95_Two_IEEE.pdf">“Two Factor Data Security Protection Mechanism for Web Based Cloud Services”</a>, International Journal of Innovative Research in Science, Engineering and Technology (IJIRSET), ISSN (Online): 2319-8753, ISSN (Print): 2347-6710 DOI:10.15680/IJIRSET.2018.0704095, Volume 7, Issue 4, pp. 3847-3850, April 2018. <a href="http://www.ijirset.com/upload/2018/april/95_Two_IEEE.pdf">Link<i class="icofont-external-link"></i></a></p></li>
+
+	 <li><p>Samiksha Nakashe, Dr. Kishor Kolhe, <a href="http://www.ijcea.com/wp-content/uploads/2018/07/3810-SMART-APPROACH-TO-CRAWL.pdf">“Smart Approach to crawl Web Interfaces with Personalized Search and Domain Classification Concept”</a>", International Journal of Computer Engineering and Applications (IJCEA), ISSN (Online): 2321-3469, Volume XII, Special Issue, pp. 1-8, May 2018. <a href="http://www.ijcea.com/wp-content/uploads/2018/07/3810-SMART-APPROACH-TO-CRAWL.pdf">Link<i class="icofont-external-link"></i></a></p></li>
+
+	 <li><p>Nikhil Bhomia, Dr. Kishor R. Kolhe, <a href="https://app.box.com/s/vzfxjq51fzn5wig9ua1byhoddnv1xfxa">“Smart Theft Alert and Data Privacy for Android Based Devices”</a>, Journal of Applied Science and Computations (JASC), ISSN (Online): 1076-5131, Volume 6, Issue 3, pp-32-38, March 2019. <a href="https://app.box.com/s/vzfxjq51fzn5wig9ua1byhoddnv1xfxa">Link<i class="icofont-external-link"></i></a></p></li>
+
+	 <li><p>Samiksha M. Nakashe, Dr. Kishor R. Kolhe, <a href="https://www.sciencepubco.com/index.php/ijet/article/view/19309/8925">“Effective approach to crawl web interfaces using a two stage framework of crawler”</a>, International Journal of Engineering and Technology (IJET-UAE), ISSN: 2227-524X, Volume 7, Issue 3.29, pp. 550-553, September, 2018. Scopus Indexed. <a href="https://www.sciencepubco.com/index.php/ijet/article/view/19309/8925">Link<i class="icofont-external-link"></i></a></p></li>
+
+	 <li><p>Nitu Ghodge, Dr. Kishor R. Kolhe, et al, <a href="http://www.ijltes.com/wp-content/uploads/2019/05/1.pdf">“Smart Travel Scheduler: An Expert System for Tourists A Survey”</a>, International Journal of Latest Transactions in Engineering And Science (IJLTES), ISSN: 2321-0605, Volume 6 Issue 3, pp. 1-6, April 2019. <a href="http://www.ijltes.com/wp-content/uploads/2019/05/1.pdf">Link<i class="icofont-external-link"></i></a></p></li>
+
+	 <li><p>Nitu Ghodge, Dr. Kishor R. Kolhe, et al., <a href="https://www.ijraset.com/fileserve.php?FID=22433">“Smart Travel Scheduler: An Expert System for Tourists”</a>, International Journal for Research in Applied Science & Engineering Technology (IJRASET), ISSN: 2321-9653, Volume 7 Issue 5, pp. 856-560, May 2019. <a href="https://www.ijraset.com/fileserve.php?FID=22433">Link<i class="icofont-external-link"></i></a></p></li>
+
+	 <li><p>Nikhil Bhomia, Kishor Kolhe, <a href="https://www.ijrte.org/wp-content/uploads/papers/v8i2S3/B11290782S319.pdf">“Anti-Theft Hybrid Solution for Tracking & Locating Mobile Devices with Data Security”</a>, International Journal of Recent Technology and Engineering (IJRTE), ISSN: 2277-3878, Volume 8, Issue 2S3, pp. 696-699, July 2019. <a href="https://www.ijrte.org/wp-content/uploads/papers/v8i2S3/B11290782S319.pdf">Link<i class="icofont-external-link"></i></a></p></li>
+
+	 <li><p>Priyanka R. Balage, Dr. Kishor R. Kolhe, <a href="https://www.ejbss.org/2020/04/clio-annual-interdisciplinary-journal.html">“Generation of E-Certificates using Custom Blockchain for Peer to Peer Network”</a>, CLIO An Annual Interdisciplinary Journal of History (CLIO AIJH), ISSN: 0976-075X, Volume 6, Issue 5, pp. 157-166, April 2020. <a href="https://www.ejbss.org/2020/04/clio-annual-interdisciplinary-journal.html">Link<i class="icofont-external-link"></i></a></p></li>
+     </ol>
+     </div>
+    </div> 
+
+	<div class="container">
+     <div class="publications_title">
+        <h3>National Journal</h3>
+     </div>
+
+     <div class="publications_para">
+     <ol id="national-journal-list">
+         <!-- Publications loaded dynamically from server -->
+         <li><p>Loading publications...</p></li>
+     </ol>
+     </div>
+    </div> 
+
+	<div class="container">
+     <div class="publications_title">
+        <h3>International Conference</h3>
+     </div>
+
+     <div class="publications_para">
+     <ol id="international-conference-list">
+         <!-- Publications loaded dynamically from server -->
+         <li><p>Loading publications...</p></li>
+	
+	 <li><p>Kishor R. Kolhe, Dr. Akhilesh R. Upadhyay, “Prediction and Assurance of Quality of Object Oriented Design by using the Design Pattern Analysis”, International Conference on Emerging Trends in Computer Science and Information Technology (ICETCSIT 2012), organized by Shri JJT University, Jhunjhunu, p. 120, 9th and 10th April, 2012.</p></li>
+	
+	 <li><p>Mr. Maruti Kalambhat, Prof. Kishor R. Kolhe, et al., “Securing, Monitoring and Controlling the LAN Environment Remotely by Using GSM Technology”, International Conference on Emerging Trends in Computer Science and Information Technology (ICETCSIT 2012), organized by Shri JJT University, Jhunjhunu, p. 96, 9th and 10th April, 2012.</p></li>
+
+	 <li><p>Ms. Kashifa Nisar Ahmed, Mr. Kishor R. Kolhe, et al., “Wishlist era : Concept Mobile Shopping”, International Conference on Emerging Trends in Computer Science and Information Technology (ICETCSIT 2012), organized by Shri JJT University, Jhunjhunu, p. 132, 9th and 10th April, 2012.</p></li>
+	
+	 <li><p>Kaushik Gotefode, Kishor Kolhe, <a href="https://ieeexplore.ieee.org/document/7503442">“Energy efficiency in wireless sensor network using Fuzzy rule and tree based routing protocol”</a>, International Conference on Energy Systems and Applications (ICESA), ISBN: 978-1-4673-6817-9, IEEE Xplore, pp. 712-717, Inspec Accession Number: 16124255, Publisher IEEE (4th July, 2016), DOI: 10.1109/ICESA.2015.7503442, 30th October – 1st November, 2015. <a href="https://ieeexplore.ieee.org/document/7503442">Link<i class="icofont-external-link"></i></a></p></li>
+
+	 <li><p>Priyanka Raut, Kishor Kolhe, “Distributed LEACH-Protocol for data transmission in WSN”, 4th International Conference on Advances in Engineering, Pharmaceutical and Applied Sciences organized by Sagar Society of Interdisciplinary, Research & Technology, Bhopal (ICIREMPS), p. 100, 24th-26th February, 2017.</p></li>
+
+	 <li><p>Yash Gupta, Kishor R. Kolhe, et al., “Email Encryption using XML standards for Enhanced Security”, “4th International Conference on Advances in Engineering, Pharmaceutical and Applied Sciences organized by Sagar Society of Interdisciplinary, Research & Technology, Bhopal (ICIREMPS), p. 88, 24th-26th February, 2017.</p></li>
+	 
+	 <li><p>Aniket Ingawale, Kishor R. Kolhe, et al., “Health Application for finding relevant multipathic health services”, “4th International Conference on Advances in Engineering, Pharmaceutical and Applied Sciences organized by Sagar Society of Interdisciplinary, Research & Technology, Bhopal (ICIREMPS), 24th-26th February, 2017.</p></li>
+
+	 <li><p>Samiksha M. Nakashe, Kishor R. Kolhe, “Effective approach to crawl Web Interfaces using A Two Stage Framework of Crawler”, International Conference on Research Advancement in Applied Engineering Sciences, Computer and Communication Technologies (ICRAAESCCT-2018), Narsapur, Telangana, ISBN: 978-81-93041-9-6, p. 105, 12th and 13th July, 2018.</p></li>
+
+	 <li><p>Samiksha M. Nakashe, Kishor R. Kolhe, <a href="https://ieeexplore.ieee.org/document/8697592">“Smart approach to crawl Web Interfaces using A Two Stage Framework of Crawler”</a>, 4th IEEE International Conference on Computing, Communication, Control and Automation (ICCUBEA-2018, Pune), ISBN: 978-1-5386-5257-2, IEEE Explore, 16th-18th August 2018. <a href="https://ieeexplore.ieee.org/document/8697592">Link<i class="icofont-external-link"></i></a></p></li>
+
+	 <li><p>Nikhil Bhomia, Dr. Kishor Kolhe, “Anti-Theft Hybrid Solution for Tracking & Locating Mobile Devices with Data Security”, International Conference on Intelligent Computing and Smart Communication Technologies (ICSCT 2019), ISBN: ISBN: 978-93-5382-460-0, Springer, p. 16, 26th and 27th July, 2019.</p></li>
+
+	 </ol>
+     </div>
+    </div> 
+
+	
+
+	<div class="container">
+     <div class="publications_title">
+        <h3>National Conference</h3>
+     </div>
+
+     <div class="publications_para">
+     <ol id="national-conference-list">
+         <!-- Publications loaded dynamically from server -->
+         <li><p>Loading publications...</p></li>
+	
+	 <li><p>Swati Waghmode, Dr. Kishor Kolhe, “Software Cost Estimation Model based on KKPCA (Kernel Principal Component Analysis)”, National Conference on Information Theory and Communication Networks (NCITCN-2014), Proceeding, pp. 4-9, 3rd and 4th January, 2014.</p></li>
+	
+	 <li><p>Priyanka Bhatewara Jain, Dr. A. Khare, Dr. Kishor R. Kolhe, “Generic Module Design for OOQP with Software Certification of and their Impact on Real Time Systems”, National Conference on Information Theory and Communication Networks (NCITCN-2014), Proceeding, pp. 211-214, 3rd and 4th January, 2014.</p></li>
+
+	 <li><p>Mrs. Swati D. Waghmode, Dr. Kishor R. Kolhe, “Hybrid Approach for Cost Estimation Method using Adaptive Value Reduction Technique”, Post Graduate Conference for Information Technology (iPGCon-2014), SKNCOE, SPPU, pp. 1-7, 4th and 5th April, 2014.</p></li>
+	
+	 <li><p>Pranjali Dhore, Kishor Kolhe, “Dynamic balancing of complex event and data recovery in cloud environment”, 4th Post Graduate Conference for Information Technology (iPGCon-2015), Amrutvahini College of Engineering, Sangamner, SPPU, pp. 1-4, 24th and 25th March, 2015.</p></li>
+
+	 <li><p>Kaushik Gotefode, Kishor Kolhe, “Balanced Energy Efficient Hierarchical Tree Based Routing Scheme in Wireless Sensor Network”, 4th Post Graduate Conference for Information Technology (iPGCon-2015), Amrutvahini College of Engineering, Sangamner, SPPU, pp. 1-4, 24th and 25th March, 2015.</p></li>
+	 
+	 <li><p>Sapana Vasave, Kishor Kolhe, “Confidentiality and efficient query services in Cloud”, 4th Post Graduate Conference for Information Technology (iPGCon-2015), Amrutvahini College of Engineering, Sangamner, SPPU, pp. 1-3, 24th and 25th March, 2015.</p></li>
+
+	 <li><p>Megha N. Baraskar, Dr. Kishor R. Kolhe, “A Survey On Mobile Cloud Computing using Blind Storage”, National Conference on “Recent Trends in Electronics, Telecommunications and Information Technology” (NCRTETIT 2015), E&TC Dept., MITCOE, Pune, 22nd and 23rd December, 2015.</p></li>
+
+	 <li><p>Megha Baraskar, Dr. Kishor Kolhe, “Confidentiality and Efficiency Improvement in Searchable Encryption using Blind Storage on Mobile Cloud”, 7th Post Graduate Conference for Information Technology (iPGDCON-2016), SCOE, SPPU, 29th and 30th April, 2016.</p></li>
+
+	 <li><p>Rameshwar Madanrao Gaikwad, Prof. Dr. Kishor R. Kolhe, “Next Generation Collaborative Filtering of Abstracts based on Typicality Method”, 7th Post Graduate Conference for Information Technology (iPGDCON-2016), SCOE, SPPU, 29th and 30th April, 2016.</p></li>
+
+	 <li><p>Priyanka R. Raut, Prof. Dr. Kishor R. Kolhe, “Improvement in Energy Consumption for Wireless Sensor Networks Using Adaptive Clustering Hierarchy”, 8th Post Graduate Conference for Information Technology (iPGCON-2017), PCCOE, SPPU, 25th and 26th April, 2017.</p></li>
+
+	 <li><p>Samiksha Nakashe, Dr. Kishor Kolhe, “Smart Approach to Crawl Web Interfaces with Personalized Search and Domain Classification Concept”, 9th Post Graduate Conference for Information Technology (iPGCON-2018), MITCOE, SPPU, 6th April, 2018.</p></li>
+
+	 <li><p>Nikhil Bhomia, Dr. Kishor Kolhe, “Anti-Theft Hybrid Solution for Tracking & Locating Mobile Devices with Data Security”, MIT WPU SYMPOSIUM-2019 for Research Scholars, 27th April, 2019.</p></li>
+
+	 </ol>
+     </div>
+    </div> 
+
+		<div class="container">
+     <div class="publications_title">
+        <h3>Research Profiles </h3>
+     </div>
+
+     <div class="publications_para">
+     <ol>
+     <li><p>Orchid ID: 0000-0003-0205-4814 <a href=" https://orcid.org/0000-0003-0205-4814">Link<i class="icofont-external-link"></i></a></p></li>
+
+	 <li><p>Linkedin Profile: Kishor Kolhe <a href="https://www.linkedin.com/in/kishor-kolhe-1696317">Link<i class="icofont-external-link"></i></a></p></li>
+	
+	 <li><p>Google Scholar Profile: <a href=" https://scholar.google.com/citations?view_op=list_works&hl=en&user=qhOPZi4AAAAJ">Link<i class="icofont-external-link"></i></a></p></li>
+	
+	 <li><p>Inflibnet Profile or Vidwan-ID : 148587 <a href="https://vidwan.inflibnet.ac.in//profile/148587">Link<i class="icofont-external-link"></i></a></p></li>
+
+	 <li><p>Scopus Profile: <a href="https://www.scopus.com/authid/detail.uri?authorId=6507998695">Link<i class="icofont-external-link"></i></a></p></li>
+	
+	 <li><p>Researcher ID (Publon) or Web of Science researcher ID : AAR-9124-2020 <a href="https://publons.com/researcher/3487965/kishor-kolhe/">Link<i class="icofont-external-link"></i></a></p></li>
+
+	 <li><p>Researchgate profile: <a href="https://www.researchgate.net/profile/Kishor_Kolhe2">Link<i class="icofont-external-link"></i></a></p></li>
+
+
+	 
+	 </ol>
+     </div>
+    </div> 
+
+
+
+
+    </section>
+
+
+
+		<br>
+		<br>
+
+		<footer id="footer">
+      <div class="container"></div>
+      <div class="copyright">
+        ©All Rights reserved and designed by
+        <strong>Dr. Kishor R. Kolhe</strong>.
+      </div>
+    </footer>
+
+
+			
+
+
+			<script src="js/vendor/jquery-2.2.4.min.js"></script>
+			<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script>
+			<script src="js/vendor/bootstrap.min.js"></script>			
+			<script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBhOdIF3Y9382fqJYt5I_sswSrEw5eihAA"></script>
+  			<script src="js/easing.min.js"></script>			
+			<script src="js/hoverIntent.js"></script>
+			<script src="js/superfish.min.js"></script>	
+			<script src="js/jquery.ajaxchimp.min.js"></script>
+			<script src="js/jquery.magnific-popup.min.js"></script>	
+    		<script src="js/jquery.tabs.min.js"></script>						
+			<script src="js/jquery.nice-select.min.js"></script>	
+			<script src="js/owl.carousel.min.js"></script>									
+			<script src="js/mail-script.js"></script>	
+			<script src="js/main.js"></script>	
+
+			<script src="plugins/fontawesome-free-5.0.1/css/fontawesome-all.css"></script>
+      <script src="bootstrap4/bootstrap.min.js"></script>
+
+      	
+<script src="js/jquery-3.2.1.min.js"></script>
+<script src="bootstrap4/popper.js"></script>
+<script src="bootstrap4/bootstrap.min.js"></script>
+<script src="plugins/greensock/TweenMax.min.js"></script>
+<script src="plugins/greensock/TimelineMax.min.js"></script>
+<script src="plugins/scrollmagic/ScrollMagic.min.js"></script>
+<script src="plugins/greensock/animation.gsap.min.js"></script>
+<script src="plugins/greensock/ScrollToPlugin.min.js"></script>
+<script src="plugins/OwlCarousel2-2.2.1/owl.carousel.js"></script>
+<script src="plugins/scrollTo/jquery.scrollTo.min.js"></script>
+<script src="plugins/easing/easing.js"></script>
+<script src="js/custom.js"></script>
+			
+						<!--<script src="js/vendor/vendor/jquery/jquery.min.js"></script>-->
+  <script src="js/vendor/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="js/vendor/vendor/jquery.easing/jquery.easing.min.js"></script>
+  <script src="js/vendor/vendor/php-email-form/validate.js"></script>
+  <script src="js/vendor/vendor/waypoints/jquery.waypoints.min.js"></script>
+  <script src="js/vendor/vendor/counterup/counterup.min.js"></script>
+  <script src="js/vendor/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="js/vendor/vendor/venobox/venobox.min.js"></script>
+  <script src="js/vendor/vendor/owl.carousel/owl.carousel.min.js"></script>
+  <script src="ajs/vendor/vendor/typed.js/typed.min.js"></script> 
+  <script src="js/vendor/vendor/aos/aos.js"></script>
+  
+
+  <!-- Template Main JS File -->
+  <script src="js/vendor/js/main.js"></script>
+  
+  <!-- Publications Dynamic Loader -->
+  <script src="js/publications_loader.js"></script>
+		</body>
+	</html>
